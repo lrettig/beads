@@ -1,5 +1,7 @@
 # Detailed Agent Instructions for Beads Development
 
+foo
+
 **For project overview and quick start, see [AGENTS.md](AGENTS.md)**
 
 This document contains detailed operational instructions for AI agents working on beads development, testing, and releases.
