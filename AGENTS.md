@@ -1,5 +1,7 @@
 # Instructions for AI Agents Working on Beads
 
+foo
+
 > **📖 For detailed development instructions**, see [AGENT_INSTRUCTIONS.md](AGENT_INSTRUCTIONS.md)
 >
 > This file provides a quick overview and reference. For in-depth operational details (development, testing, releases, git workflow), consult the detailed instructions.
